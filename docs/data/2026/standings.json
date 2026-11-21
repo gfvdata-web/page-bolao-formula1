@@ -8,7 +8,7 @@
     "max_points": 13
   },
   "meta": {
-    "rodadas": 20,
+    "rodadas": 21,
     "rodadas_totais": 23,
     "parcial": false,
     "faltando": []
@@ -419,6 +419,27 @@
         "francez",
         "caliman"
       ]
+    },
+    {
+      "round": 21,
+      "race_id": "2026-21",
+      "race": "Las Vegas",
+      "circuit": "vegas",
+      "date": "2026-11-22",
+      "sprint": false,
+      "bonus_driver": "LAW",
+      "min_score": 3,
+      "bet_order": [
+        "guilherme",
+        "ferrari",
+        "francez",
+        "vinicius",
+        "dalla",
+        "caio_l",
+        "paganini",
+        "caliman",
+        "igor"
+      ]
     }
   ],
   "players": [
@@ -426,17 +447,17 @@
       "position": 1,
       "player_id": "dalla",
       "name": "Dalla",
-      "total": 132,
-      "total_calculado": 132,
-      "top6_total": 130,
+      "total": 137,
+      "total_calculado": 137,
+      "top6_total": 135,
       "bonus_total": 2,
       "carry_points": 0,
       "carry_rounds": 0,
       "avulsos_points": 0,
-      "total_somado": 132,
+      "total_somado": 137,
       "rounds_sem_palpite": [],
-      "rounds_played": 20,
-      "avg_points": 6.6,
+      "rounds_played": 21,
+      "avg_points": 6.5,
       "per_round": {
         "1": 4,
         "2": 8,
@@ -457,7 +478,8 @@
         "17": 8,
         "18": 6,
         "19": 7,
-        "20": 4
+        "20": 4,
+        "21": 5
       },
       "compensated_rounds": [],
       "compensation_total": 0
@@ -466,17 +488,17 @@
       "position": 2,
       "player_id": "ferrari",
       "name": "Ferrari",
-      "total": 129,
-      "total_calculado": 129,
-      "top6_total": 125,
+      "total": 133,
+      "total_calculado": 133,
+      "top6_total": 129,
       "bonus_total": 4,
       "carry_points": 0,
       "carry_rounds": 0,
       "avulsos_points": 0,
-      "total_somado": 129,
+      "total_somado": 133,
       "rounds_sem_palpite": [],
-      "rounds_played": 20,
-      "avg_points": 6.5,
+      "rounds_played": 21,
+      "avg_points": 6.3,
       "per_round": {
         "1": 7,
         "2": 7,
@@ -497,7 +519,8 @@
         "17": 8,
         "18": 8,
         "19": 8,
-        "20": 5
+        "20": 5,
+        "21": 4
       },
       "compensated_rounds": [],
       "compensation_total": 0
@@ -506,17 +529,17 @@
       "position": 3,
       "player_id": "vinicius",
       "name": "Vinícius",
-      "total": 127,
-      "total_calculado": 127,
-      "top6_total": 125,
+      "total": 131,
+      "total_calculado": 131,
+      "top6_total": 129,
       "bonus_total": 2,
       "carry_points": 0,
       "carry_rounds": 0,
       "avulsos_points": 0,
-      "total_somado": 127,
+      "total_somado": 131,
       "rounds_sem_palpite": [],
-      "rounds_played": 20,
-      "avg_points": 6.3,
+      "rounds_played": 21,
+      "avg_points": 6.2,
       "per_round": {
         "1": 4,
         "2": 7,
@@ -537,7 +560,8 @@
         "17": 8,
         "18": 7,
         "19": 5,
-        "20": 4
+        "20": 4,
+        "21": 4
       },
       "compensated_rounds": [],
       "compensation_total": 0
@@ -546,17 +570,17 @@
       "position": 4,
       "player_id": "caliman",
       "name": "Caliman",
-      "total": 120,
-      "total_calculado": 120,
-      "top6_total": 113,
+      "total": 125,
+      "total_calculado": 125,
+      "top6_total": 118,
       "bonus_total": 3,
       "carry_points": 0,
       "carry_rounds": 0,
       "avulsos_points": 0,
-      "total_somado": 120,
+      "total_somado": 125,
       "rounds_sem_palpite": [],
-      "rounds_played": 19,
-      "avg_points": 6.1,
+      "rounds_played": 20,
+      "avg_points": 6.0,
       "per_round": {
         "1": 4,
         "2": 6,
@@ -576,7 +600,8 @@
         "16": 5,
         "17": 8,
         "19": 6,
-        "20": 4
+        "20": 4,
+        "21": 5
       },
       "compensated_rounds": [
         18
@@ -587,17 +612,17 @@
       "position": 5,
       "player_id": "guilherme",
       "name": "Guilherme",
-      "total": 112,
-      "total_calculado": 112,
-      "top6_total": 110,
+      "total": 116,
+      "total_calculado": 116,
+      "top6_total": 114,
       "bonus_total": 2,
       "carry_points": 0,
       "carry_rounds": 0,
       "avulsos_points": 0,
-      "total_somado": 112,
+      "total_somado": 116,
       "rounds_sem_palpite": [],
-      "rounds_played": 20,
-      "avg_points": 5.6,
+      "rounds_played": 21,
+      "avg_points": 5.5,
       "per_round": {
         "1": 4,
         "2": 6,
@@ -618,7 +643,8 @@
         "17": 5,
         "18": 6,
         "19": 7,
-        "20": 4
+        "20": 4,
+        "21": 4
       },
       "compensated_rounds": [],
       "compensation_total": 0
@@ -627,17 +653,17 @@
       "position": 6,
       "player_id": "igor",
       "name": "Igor",
-      "total": 111,
-      "total_calculado": 111,
-      "top6_total": 102,
+      "total": 115,
+      "total_calculado": 115,
+      "top6_total": 106,
       "bonus_total": 0,
       "carry_points": 0,
       "carry_rounds": 0,
       "avulsos_points": 0,
-      "total_somado": 111,
+      "total_somado": 115,
       "rounds_sem_palpite": [],
-      "rounds_played": 17,
-      "avg_points": 6.0,
+      "rounds_played": 18,
+      "avg_points": 5.9,
       "per_round": {
         "1": 4,
         "2": 8,
@@ -655,7 +681,8 @@
         "15": 5,
         "16": 6,
         "17": 6,
-        "19": 6
+        "19": 6,
+        "21": 4
       },
       "compensated_rounds": [
         7,
@@ -668,17 +695,17 @@
       "position": 7,
       "player_id": "caio_l",
       "name": "Caio Lopes",
-      "total": 106,
-      "total_calculado": 106,
-      "top6_total": 81,
+      "total": 110,
+      "total_calculado": 110,
+      "top6_total": 85,
       "bonus_total": 0,
       "carry_points": 0,
       "carry_rounds": 0,
       "avulsos_points": 0,
-      "total_somado": 106,
+      "total_somado": 110,
       "rounds_sem_palpite": [],
-      "rounds_played": 14,
-      "avg_points": 5.8,
+      "rounds_played": 15,
+      "avg_points": 5.7,
       "per_round": {
         "1": 4,
         "3": 8,
@@ -693,7 +720,8 @@
         "15": 7,
         "16": 5,
         "18": 5,
-        "20": 3
+        "20": 3,
+        "21": 4
       },
       "compensated_rounds": [
         2,
@@ -709,14 +737,14 @@
       "position": 8,
       "player_id": "filipe",
       "name": "Filipe",
-      "total": 103,
-      "total_calculado": 103,
+      "total": 106,
+      "total_calculado": 106,
       "top6_total": 67,
       "bonus_total": 1,
       "carry_points": 0,
       "carry_rounds": 0,
       "avulsos_points": 0,
-      "total_somado": 103,
+      "total_somado": 106,
       "rounds_sem_palpite": [],
       "rounds_played": 11,
       "avg_points": 6.2,
@@ -742,25 +770,26 @@
         6,
         7,
         8,
-        16
+        16,
+        21
       ],
-      "compensation_total": 35
+      "compensation_total": 38
     },
     {
       "position": 9,
       "player_id": "francez",
       "name": "Francez",
-      "total": 99,
-      "total_calculado": 99,
-      "top6_total": 63,
+      "total": 103,
+      "total_calculado": 103,
+      "top6_total": 67,
       "bonus_total": 1,
       "carry_points": 0,
       "carry_rounds": 0,
       "avulsos_points": 0,
-      "total_somado": 99,
+      "total_somado": 103,
       "rounds_sem_palpite": [],
-      "rounds_played": 11,
-      "avg_points": 5.8,
+      "rounds_played": 12,
+      "avg_points": 5.7,
       "per_round": {
         "2": 5,
         "3": 6,
@@ -772,7 +801,8 @@
         "15": 4,
         "18": 6,
         "19": 6,
-        "20": 4
+        "20": 4,
+        "21": 4
       },
       "compensated_rounds": [
         1,
@@ -791,24 +821,25 @@
       "position": 10,
       "player_id": "paganini",
       "name": "Paganini",
-      "total": 92,
-      "total_calculado": 92,
-      "top6_total": 35,
+      "total": 98,
+      "total_calculado": 98,
+      "top6_total": 41,
       "bonus_total": 0,
       "carry_points": 0,
       "carry_rounds": 0,
       "avulsos_points": 0,
-      "total_somado": 92,
+      "total_somado": 98,
       "rounds_sem_palpite": [],
-      "rounds_played": 6,
-      "avg_points": 5.8,
+      "rounds_played": 7,
+      "avg_points": 5.9,
       "per_round": {
         "15": 5,
         "16": 6,
         "17": 7,
         "18": 6,
         "19": 6,
-        "20": 5
+        "20": 5,
+        "21": 6
       },
       "compensated_rounds": [
         1,
@@ -832,14 +863,14 @@
       "position": 11,
       "player_id": "lage",
       "name": "Lage",
-      "total": 84,
-      "total_calculado": 84,
+      "total": 87,
+      "total_calculado": 87,
       "top6_total": 18,
       "bonus_total": 0,
       "carry_points": 0,
       "carry_rounds": 0,
       "avulsos_points": 0,
-      "total_somado": 84,
+      "total_somado": 87,
       "rounds_sem_palpite": [],
       "rounds_played": 3,
       "avg_points": 6.0,
@@ -865,9 +896,10 @@
         17,
         18,
         19,
-        20
+        20,
+        21
       ],
-      "compensation_total": 66
+      "compensation_total": 69
     }
   ]
 }

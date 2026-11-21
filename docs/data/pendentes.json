@@ -1,10 +1,4 @@
 {
   "temporada": 2026,
-  "pendentes": [
-    {
-      "round": 21,
-      "race": "Las Vegas",
-      "qualifying_utc": "2026-11-21T04:00:00Z"
-    }
-  ]
+  "pendentes": []
 }

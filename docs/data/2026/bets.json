@@ -900,6 +900,69 @@
               "points": 0
             }
           ]
+        },
+        "21": {
+          "round": 21,
+          "race_id": "2026-21",
+          "race": "Las Vegas",
+          "top6": [
+            "VER",
+            "RUS",
+            "ANT",
+            "LEC",
+            "NOR",
+            "HAM"
+          ],
+          "top6_detail": [
+            {
+              "pos": 1,
+              "guess": "VER",
+              "real": "ANT",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 2,
+              "guess": "RUS",
+              "real": "VER",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 3,
+              "guess": "ANT",
+              "real": "RUS",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 4,
+              "guess": "LEC",
+              "real": "NOR",
+              "points": 0,
+              "reason": "fora"
+            },
+            {
+              "pos": 5,
+              "guess": "NOR",
+              "real": "HAD",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 6,
+              "guess": "HAM",
+              "real": "LIN",
+              "points": 0,
+              "reason": "fora"
+            }
+          ],
+          "top6_points": 4,
+          "bonus_driver": "LAW",
+          "bonus_guess": 13,
+          "bonus_real_pos": 8,
+          "bonus_points": 0,
+          "total": 4
         }
       }
     },
@@ -2117,6 +2180,69 @@
               "points": 0
             }
           ]
+        },
+        "21": {
+          "round": 21,
+          "race_id": "2026-21",
+          "race": "Las Vegas",
+          "top6": [
+            "VER",
+            "ANT",
+            "RUS",
+            "HAM",
+            "NOR",
+            "LEC"
+          ],
+          "top6_detail": [
+            {
+              "pos": 1,
+              "guess": "VER",
+              "real": "ANT",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 2,
+              "guess": "ANT",
+              "real": "VER",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 3,
+              "guess": "RUS",
+              "real": "RUS",
+              "points": 2,
+              "reason": "exata"
+            },
+            {
+              "pos": 4,
+              "guess": "HAM",
+              "real": "NOR",
+              "points": 0,
+              "reason": "fora"
+            },
+            {
+              "pos": 5,
+              "guess": "NOR",
+              "real": "HAD",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 6,
+              "guess": "LEC",
+              "real": "LIN",
+              "points": 0,
+              "reason": "fora"
+            }
+          ],
+          "top6_points": 5,
+          "bonus_driver": "LAW",
+          "bonus_guess": 10,
+          "bonus_real_pos": 8,
+          "bonus_points": 0,
+          "total": 5
         }
       }
     },
@@ -3397,6 +3523,69 @@
               "points": 0
             }
           ]
+        },
+        "21": {
+          "round": 21,
+          "race_id": "2026-21",
+          "race": "Las Vegas",
+          "top6": [
+            "VER",
+            "ANT",
+            "RUS",
+            "HAM",
+            "LEC",
+            "NOR"
+          ],
+          "top6_detail": [
+            {
+              "pos": 1,
+              "guess": "VER",
+              "real": "ANT",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 2,
+              "guess": "ANT",
+              "real": "VER",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 3,
+              "guess": "RUS",
+              "real": "RUS",
+              "points": 2,
+              "reason": "exata"
+            },
+            {
+              "pos": 4,
+              "guess": "HAM",
+              "real": "NOR",
+              "points": 0,
+              "reason": "fora"
+            },
+            {
+              "pos": 5,
+              "guess": "LEC",
+              "real": "HAD",
+              "points": 0,
+              "reason": "fora"
+            },
+            {
+              "pos": 6,
+              "guess": "NOR",
+              "real": "LIN",
+              "points": 1,
+              "reason": "no top6"
+            }
+          ],
+          "top6_points": 5,
+          "bonus_driver": "LAW",
+          "bonus_guess": 10,
+          "bonus_real_pos": 8,
+          "bonus_points": 0,
+          "total": 5
         }
       }
     },
@@ -4677,6 +4866,69 @@
               "points": 0
             }
           ]
+        },
+        "21": {
+          "round": 21,
+          "race_id": "2026-21",
+          "race": "Las Vegas",
+          "top6": [
+            "VER",
+            "NOR",
+            "ANT",
+            "HAM",
+            "LEC",
+            "RUS"
+          ],
+          "top6_detail": [
+            {
+              "pos": 1,
+              "guess": "VER",
+              "real": "ANT",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 2,
+              "guess": "NOR",
+              "real": "VER",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 3,
+              "guess": "ANT",
+              "real": "RUS",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 4,
+              "guess": "HAM",
+              "real": "NOR",
+              "points": 0,
+              "reason": "fora"
+            },
+            {
+              "pos": 5,
+              "guess": "LEC",
+              "real": "HAD",
+              "points": 0,
+              "reason": "fora"
+            },
+            {
+              "pos": 6,
+              "guess": "RUS",
+              "real": "LIN",
+              "points": 1,
+              "reason": "no top6"
+            }
+          ],
+          "top6_points": 4,
+          "bonus_driver": "LAW",
+          "bonus_guess": 11,
+          "bonus_real_pos": 8,
+          "bonus_points": 0,
+          "total": 4
         }
       }
     },
@@ -6103,6 +6355,69 @@
               "points": 0
             }
           ]
+        },
+        "21": {
+          "round": 21,
+          "race_id": "2026-21",
+          "race": "Las Vegas",
+          "top6": [
+            "VER",
+            "HAM",
+            "ANT",
+            "RUS",
+            "LEC",
+            "NOR"
+          ],
+          "top6_detail": [
+            {
+              "pos": 1,
+              "guess": "VER",
+              "real": "ANT",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 2,
+              "guess": "HAM",
+              "real": "VER",
+              "points": 0,
+              "reason": "fora"
+            },
+            {
+              "pos": 3,
+              "guess": "ANT",
+              "real": "RUS",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 4,
+              "guess": "RUS",
+              "real": "NOR",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 5,
+              "guess": "LEC",
+              "real": "HAD",
+              "points": 0,
+              "reason": "fora"
+            },
+            {
+              "pos": 6,
+              "guess": "NOR",
+              "real": "LIN",
+              "points": 1,
+              "reason": "no top6"
+            }
+          ],
+          "top6_points": 4,
+          "bonus_driver": "LAW",
+          "bonus_guess": 13,
+          "bonus_real_pos": 8,
+          "bonus_points": 0,
+          "total": 4
         }
       }
     },
@@ -7383,6 +7698,69 @@
               "points": 0
             }
           ]
+        },
+        "21": {
+          "round": 21,
+          "race_id": "2026-21",
+          "race": "Las Vegas",
+          "top6": [
+            "VER",
+            "ANT",
+            "LEC",
+            "RUS",
+            "NOR",
+            "HAM"
+          ],
+          "top6_detail": [
+            {
+              "pos": 1,
+              "guess": "VER",
+              "real": "ANT",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 2,
+              "guess": "ANT",
+              "real": "VER",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 3,
+              "guess": "LEC",
+              "real": "RUS",
+              "points": 0,
+              "reason": "fora"
+            },
+            {
+              "pos": 4,
+              "guess": "RUS",
+              "real": "NOR",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 5,
+              "guess": "NOR",
+              "real": "HAD",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 6,
+              "guess": "HAM",
+              "real": "LIN",
+              "points": 0,
+              "reason": "fora"
+            }
+          ],
+          "top6_points": 4,
+          "bonus_driver": "LAW",
+          "bonus_guess": 12,
+          "bonus_real_pos": 8,
+          "bonus_points": 0,
+          "total": 4
         }
       }
     },
@@ -8460,6 +8838,69 @@
           "bonus_real_pos": 6,
           "bonus_points": 0,
           "total": 6
+        },
+        "21": {
+          "round": 21,
+          "race_id": "2026-21",
+          "race": "Las Vegas",
+          "top6": [
+            "VER",
+            "HAM",
+            "ANT",
+            "LEC",
+            "RUS",
+            "NOR"
+          ],
+          "top6_detail": [
+            {
+              "pos": 1,
+              "guess": "VER",
+              "real": "ANT",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 2,
+              "guess": "HAM",
+              "real": "VER",
+              "points": 0,
+              "reason": "fora"
+            },
+            {
+              "pos": 3,
+              "guess": "ANT",
+              "real": "RUS",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 4,
+              "guess": "LEC",
+              "real": "NOR",
+              "points": 0,
+              "reason": "fora"
+            },
+            {
+              "pos": 5,
+              "guess": "RUS",
+              "real": "HAD",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 6,
+              "guess": "NOR",
+              "real": "LIN",
+              "points": 1,
+              "reason": "no top6"
+            }
+          ],
+          "top6_points": 4,
+          "bonus_driver": "LAW",
+          "bonus_guess": 13,
+          "bonus_real_pos": 8,
+          "bonus_points": 0,
+          "total": 4
         }
       }
     },
@@ -9053,6 +9494,69 @@
               "points": 0
             }
           ]
+        },
+        "21": {
+          "round": 21,
+          "race_id": "2026-21",
+          "race": "Las Vegas",
+          "top6": [
+            "ANT",
+            "VER",
+            "NOR",
+            "RUS",
+            "LEC",
+            "HAM"
+          ],
+          "top6_detail": [
+            {
+              "pos": 1,
+              "guess": "ANT",
+              "real": "ANT",
+              "points": 2,
+              "reason": "exata"
+            },
+            {
+              "pos": 2,
+              "guess": "VER",
+              "real": "VER",
+              "points": 2,
+              "reason": "exata"
+            },
+            {
+              "pos": 3,
+              "guess": "NOR",
+              "real": "RUS",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 4,
+              "guess": "RUS",
+              "real": "NOR",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 5,
+              "guess": "LEC",
+              "real": "HAD",
+              "points": 0,
+              "reason": "fora"
+            },
+            {
+              "pos": 6,
+              "guess": "HAM",
+              "real": "LIN",
+              "points": 0,
+              "reason": "fora"
+            }
+          ],
+          "top6_points": 6,
+          "bonus_driver": "LAW",
+          "bonus_guess": 9,
+          "bonus_real_pos": 8,
+          "bonus_points": 0,
+          "total": 6
         }
       }
     },
@@ -10333,6 +10837,69 @@
               "points": 0
             }
           ]
+        },
+        "21": {
+          "round": 21,
+          "race_id": "2026-21",
+          "race": "Las Vegas",
+          "top6": [
+            "VER",
+            "NOR",
+            "ANT",
+            "HAM",
+            "LEC",
+            "RUS"
+          ],
+          "top6_detail": [
+            {
+              "pos": 1,
+              "guess": "VER",
+              "real": "ANT",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 2,
+              "guess": "NOR",
+              "real": "VER",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 3,
+              "guess": "ANT",
+              "real": "RUS",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 4,
+              "guess": "HAM",
+              "real": "NOR",
+              "points": 0,
+              "reason": "fora"
+            },
+            {
+              "pos": 5,
+              "guess": "LEC",
+              "real": "HAD",
+              "points": 0,
+              "reason": "fora"
+            },
+            {
+              "pos": 6,
+              "guess": "RUS",
+              "real": "LIN",
+              "points": 1,
+              "reason": "no top6"
+            }
+          ],
+          "top6_points": 4,
+          "bonus_driver": "LAW",
+          "bonus_guess": 11,
+          "bonus_real_pos": 8,
+          "bonus_points": 0,
+          "total": 4
         }
       }
     }
