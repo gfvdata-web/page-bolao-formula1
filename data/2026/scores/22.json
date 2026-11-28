@@ -1,0 +1,486 @@
+{
+  "round": 22,
+  "race_id": "2026-22",
+  "race": "Lusail",
+  "circuit": "losail",
+  "date": "2026-11-29",
+  "sprint": false,
+  "bonus_driver": "RUS",
+  "min_score": 3,
+  "bet_order": [
+    "guilherme",
+    "vinicius",
+    "paganini",
+    "filipe",
+    "caliman",
+    "caio_l",
+    "dalla"
+  ],
+  "result_order": [
+    "RUS",
+    "ANT",
+    "NOR",
+    "PIA",
+    "HAD",
+    "VER",
+    "LEC",
+    "LIN",
+    "HAM",
+    "LAW",
+    "BEA",
+    "GAS",
+    "BOR",
+    "COL",
+    "CAM",
+    "HUL",
+    "SAI",
+    "ALB",
+    "ALO",
+    "STR",
+    "BOT",
+    "PER"
+  ],
+  "players": [
+    {
+      "player_id": "caio_l",
+      "player_raw": "Caio L.",
+      "name": "Caio Lopes",
+      "top6": [
+        "ANT",
+        "RUS",
+        "NOR",
+        "PIA",
+        "VER",
+        "HAD"
+      ],
+      "top6_detail": [
+        {
+          "pos": 1,
+          "guess": "ANT",
+          "real": "RUS",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 2,
+          "guess": "RUS",
+          "real": "ANT",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 3,
+          "guess": "NOR",
+          "real": "NOR",
+          "points": 2,
+          "reason": "exata"
+        },
+        {
+          "pos": 4,
+          "guess": "PIA",
+          "real": "PIA",
+          "points": 2,
+          "reason": "exata"
+        },
+        {
+          "pos": 5,
+          "guess": "VER",
+          "real": "HAD",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 6,
+          "guess": "HAD",
+          "real": "VER",
+          "points": 1,
+          "reason": "no top6"
+        }
+      ],
+      "top6_points": 8,
+      "bonus_guess": 2,
+      "bonus_real_pos": 1,
+      "bonus_points": 0,
+      "total": 8,
+      "total_recalculado": null
+    },
+    {
+      "player_id": "paganini",
+      "player_raw": "Paganini",
+      "name": "Paganini",
+      "top6": [
+        "ANT",
+        "VER",
+        "NOR",
+        "RUS",
+        "HAD",
+        "PIA"
+      ],
+      "top6_detail": [
+        {
+          "pos": 1,
+          "guess": "ANT",
+          "real": "RUS",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 2,
+          "guess": "VER",
+          "real": "ANT",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 3,
+          "guess": "NOR",
+          "real": "NOR",
+          "points": 2,
+          "reason": "exata"
+        },
+        {
+          "pos": 4,
+          "guess": "RUS",
+          "real": "PIA",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 5,
+          "guess": "HAD",
+          "real": "HAD",
+          "points": 2,
+          "reason": "exata"
+        },
+        {
+          "pos": 6,
+          "guess": "PIA",
+          "real": "VER",
+          "points": 1,
+          "reason": "no top6"
+        }
+      ],
+      "top6_points": 8,
+      "bonus_guess": 4,
+      "bonus_real_pos": 1,
+      "bonus_points": 0,
+      "total": 8,
+      "total_recalculado": null
+    },
+    {
+      "player_id": "filipe",
+      "player_raw": "Filipe",
+      "name": "Filipe",
+      "top6": [
+        "ANT",
+        "RUS",
+        "VER",
+        "NOR",
+        "HAD",
+        "PIA"
+      ],
+      "top6_detail": [
+        {
+          "pos": 1,
+          "guess": "ANT",
+          "real": "RUS",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 2,
+          "guess": "RUS",
+          "real": "ANT",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 3,
+          "guess": "VER",
+          "real": "NOR",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 4,
+          "guess": "NOR",
+          "real": "PIA",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 5,
+          "guess": "HAD",
+          "real": "HAD",
+          "points": 2,
+          "reason": "exata"
+        },
+        {
+          "pos": 6,
+          "guess": "PIA",
+          "real": "VER",
+          "points": 1,
+          "reason": "no top6"
+        }
+      ],
+      "top6_points": 7,
+      "bonus_guess": 2,
+      "bonus_real_pos": 1,
+      "bonus_points": 0,
+      "total": 7,
+      "total_recalculado": null
+    },
+    {
+      "player_id": "caliman",
+      "player_raw": "Caliman",
+      "name": "Caliman",
+      "top6": [
+        "ANT",
+        "VER",
+        "RUS",
+        "NOR",
+        "PIA",
+        "HAD"
+      ],
+      "top6_detail": [
+        {
+          "pos": 1,
+          "guess": "ANT",
+          "real": "RUS",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 2,
+          "guess": "VER",
+          "real": "ANT",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 3,
+          "guess": "RUS",
+          "real": "NOR",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 4,
+          "guess": "NOR",
+          "real": "PIA",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 5,
+          "guess": "PIA",
+          "real": "HAD",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 6,
+          "guess": "HAD",
+          "real": "VER",
+          "points": 1,
+          "reason": "no top6"
+        }
+      ],
+      "top6_points": 6,
+      "bonus_guess": 2,
+      "bonus_real_pos": 1,
+      "bonus_points": 0,
+      "total": 6,
+      "total_recalculado": null
+    },
+    {
+      "player_id": "guilherme",
+      "player_raw": "Guilherme",
+      "name": "Guilherme",
+      "top6": [
+        "ANT",
+        "RUS",
+        "VER",
+        "NOR",
+        "PIA",
+        "HAD"
+      ],
+      "top6_detail": [
+        {
+          "pos": 1,
+          "guess": "ANT",
+          "real": "RUS",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 2,
+          "guess": "RUS",
+          "real": "ANT",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 3,
+          "guess": "VER",
+          "real": "NOR",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 4,
+          "guess": "NOR",
+          "real": "PIA",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 5,
+          "guess": "PIA",
+          "real": "HAD",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 6,
+          "guess": "HAD",
+          "real": "VER",
+          "points": 1,
+          "reason": "no top6"
+        }
+      ],
+      "top6_points": 6,
+      "bonus_guess": 3,
+      "bonus_real_pos": 1,
+      "bonus_points": 0,
+      "total": 6,
+      "total_recalculado": null
+    },
+    {
+      "player_id": "vinicius",
+      "player_raw": "Vinícius",
+      "name": "Vinícius",
+      "top6": [
+        "ANT",
+        "RUS",
+        "VER",
+        "NOR",
+        "PIA",
+        "HAD"
+      ],
+      "top6_detail": [
+        {
+          "pos": 1,
+          "guess": "ANT",
+          "real": "RUS",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 2,
+          "guess": "RUS",
+          "real": "ANT",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 3,
+          "guess": "VER",
+          "real": "NOR",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 4,
+          "guess": "NOR",
+          "real": "PIA",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 5,
+          "guess": "PIA",
+          "real": "HAD",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 6,
+          "guess": "HAD",
+          "real": "VER",
+          "points": 1,
+          "reason": "no top6"
+        }
+      ],
+      "top6_points": 6,
+      "bonus_guess": 2,
+      "bonus_real_pos": 1,
+      "bonus_points": 0,
+      "total": 6,
+      "total_recalculado": null
+    },
+    {
+      "player_id": "dalla",
+      "player_raw": "Dalla",
+      "name": "Dalla",
+      "top6": [
+        "ANT",
+        "VER",
+        "RUS",
+        "NOR",
+        "HAR",
+        "LEC"
+      ],
+      "top6_detail": [
+        {
+          "pos": 1,
+          "guess": "ANT",
+          "real": "RUS",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 2,
+          "guess": "VER",
+          "real": "ANT",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 3,
+          "guess": "RUS",
+          "real": "NOR",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 4,
+          "guess": "NOR",
+          "real": "PIA",
+          "points": 1,
+          "reason": "no top6"
+        },
+        {
+          "pos": 5,
+          "guess": "HAR",
+          "real": "HAD",
+          "points": 0,
+          "reason": "fora"
+        },
+        {
+          "pos": 6,
+          "guess": "LEC",
+          "real": "VER",
+          "points": 0,
+          "reason": "fora"
+        }
+      ],
+      "top6_points": 4,
+      "bonus_guess": 3,
+      "bonus_real_pos": 1,
+      "bonus_points": 0,
+      "total": 4,
+      "total_recalculado": null
+    }
+  ]
+}
