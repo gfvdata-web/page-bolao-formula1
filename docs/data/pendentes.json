@@ -1,4 +1,10 @@
 {
   "temporada": 2026,
-  "pendentes": []
+  "pendentes": [
+    {
+      "round": 22,
+      "race": "Lusail",
+      "qualifying_utc": "2026-11-28T18:00:00Z"
+    }
+  ]
 }
