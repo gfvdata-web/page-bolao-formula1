@@ -3719,11 +3719,11 @@
           "race": "Lusail",
           "top6": [
             "ANT",
-            "VER",
             "RUS",
+            "VER",
             "NOR",
-            "HAR",
-            "LEC"
+            "PIA",
+            "HAD"
           ],
           "top6_detail": [
             {
@@ -3735,14 +3735,14 @@
             },
             {
               "pos": 2,
-              "guess": "VER",
+              "guess": "RUS",
               "real": "ANT",
               "points": 1,
               "reason": "no top6"
             },
             {
               "pos": 3,
-              "guess": "RUS",
+              "guess": "VER",
               "real": "NOR",
               "points": 1,
               "reason": "no top6"
@@ -3756,25 +3756,25 @@
             },
             {
               "pos": 5,
-              "guess": "HAR",
+              "guess": "PIA",
               "real": "HAD",
-              "points": 0,
-              "reason": "fora"
+              "points": 1,
+              "reason": "no top6"
             },
             {
               "pos": 6,
-              "guess": "LEC",
+              "guess": "HAD",
               "real": "VER",
-              "points": 0,
-              "reason": "fora"
+              "points": 1,
+              "reason": "no top6"
             }
           ],
-          "top6_points": 4,
+          "top6_points": 6,
           "bonus_driver": "RUS",
-          "bonus_guess": 3,
+          "bonus_guess": 2,
           "bonus_real_pos": 1,
           "bonus_points": 0,
-          "total": 4
+          "total": 6
         }
       }
     },
@@ -5116,6 +5116,69 @@
           "bonus_driver": "LAW",
           "bonus_guess": 11,
           "bonus_real_pos": 8,
+          "bonus_points": 0,
+          "total": 4
+        },
+        "22": {
+          "round": 22,
+          "race_id": "2026-22",
+          "race": "Lusail",
+          "top6": [
+            "ANT",
+            "VER",
+            "RUS",
+            "NOR",
+            "HAR",
+            "LEC"
+          ],
+          "top6_detail": [
+            {
+              "pos": 1,
+              "guess": "ANT",
+              "real": "RUS",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 2,
+              "guess": "VER",
+              "real": "ANT",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 3,
+              "guess": "RUS",
+              "real": "NOR",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 4,
+              "guess": "NOR",
+              "real": "PIA",
+              "points": 1,
+              "reason": "no top6"
+            },
+            {
+              "pos": 5,
+              "guess": "HAR",
+              "real": "HAD",
+              "points": 0,
+              "reason": "fora"
+            },
+            {
+              "pos": 6,
+              "guess": "LEC",
+              "real": "VER",
+              "points": 0,
+              "reason": "fora"
+            }
+          ],
+          "top6_points": 4,
+          "bonus_driver": "RUS",
+          "bonus_guess": 3,
+          "bonus_real_pos": 1,
           "bonus_points": 0,
           "total": 4
         }

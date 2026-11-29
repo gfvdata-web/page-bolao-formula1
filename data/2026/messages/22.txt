@@ -57,6 +57,15 @@ P2
 
 Dalla
 ANT
+RUS
+VER
+NOR
+PIA
+HAD
+P2
+
+Ferrari
+ANT
 VER
 RUS
 NOR
