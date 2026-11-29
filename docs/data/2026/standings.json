@@ -449,7 +449,7 @@
       "date": "2026-11-29",
       "sprint": false,
       "bonus_driver": "RUS",
-      "min_score": 3,
+      "min_score": 5,
       "bet_order": [
         "guilherme",
         "vinicius",
@@ -509,17 +509,17 @@
       "position": 2,
       "player_id": "ferrari",
       "name": "Ferrari",
-      "total": 137,
-      "total_calculado": 137,
-      "top6_total": 133,
+      "total": 139,
+      "total_calculado": 139,
+      "top6_total": 135,
       "bonus_total": 4,
       "carry_points": 0,
       "carry_rounds": 0,
       "avulsos_points": 0,
-      "total_somado": 137,
+      "total_somado": 139,
       "rounds_sem_palpite": [],
       "rounds_played": 22,
-      "avg_points": 6.2,
+      "avg_points": 6.3,
       "per_round": {
         "1": 7,
         "2": 7,
@@ -542,7 +542,7 @@
         "19": 8,
         "20": 5,
         "21": 4,
-        "22": 4
+        "22": 6
       },
       "compensated_rounds": [],
       "compensation_total": 0
@@ -676,6 +676,49 @@
     },
     {
       "position": 6,
+      "player_id": "igor",
+      "name": "Igor",
+      "total": 120,
+      "total_calculado": 120,
+      "top6_total": 106,
+      "bonus_total": 0,
+      "carry_points": 0,
+      "carry_rounds": 0,
+      "avulsos_points": 0,
+      "total_somado": 120,
+      "rounds_sem_palpite": [],
+      "rounds_played": 18,
+      "avg_points": 5.9,
+      "per_round": {
+        "1": 4,
+        "2": 8,
+        "3": 6,
+        "4": 5,
+        "5": 8,
+        "6": 6,
+        "8": 6,
+        "9": 6,
+        "10": 7,
+        "11": 7,
+        "12": 5,
+        "13": 5,
+        "14": 6,
+        "15": 5,
+        "16": 6,
+        "17": 6,
+        "19": 6,
+        "21": 4
+      },
+      "compensated_rounds": [
+        7,
+        18,
+        20,
+        22
+      ],
+      "compensation_total": 14
+    },
+    {
+      "position": 7,
       "player_id": "caio_l",
       "name": "Caio Lopes",
       "total": 118,
@@ -716,49 +759,6 @@
         19
       ],
       "compensation_total": 25
-    },
-    {
-      "position": 7,
-      "player_id": "igor",
-      "name": "Igor",
-      "total": 118,
-      "total_calculado": 118,
-      "top6_total": 106,
-      "bonus_total": 0,
-      "carry_points": 0,
-      "carry_rounds": 0,
-      "avulsos_points": 0,
-      "total_somado": 118,
-      "rounds_sem_palpite": [],
-      "rounds_played": 18,
-      "avg_points": 5.9,
-      "per_round": {
-        "1": 4,
-        "2": 8,
-        "3": 6,
-        "4": 5,
-        "5": 8,
-        "6": 6,
-        "8": 6,
-        "9": 6,
-        "10": 7,
-        "11": 7,
-        "12": 5,
-        "13": 5,
-        "14": 6,
-        "15": 5,
-        "16": 6,
-        "17": 6,
-        "19": 6,
-        "21": 4
-      },
-      "compensated_rounds": [
-        7,
-        18,
-        20,
-        22
-      ],
-      "compensation_total": 12
     },
     {
       "position": 8,
@@ -807,14 +807,14 @@
       "position": 9,
       "player_id": "francez",
       "name": "Francez",
-      "total": 106,
-      "total_calculado": 106,
+      "total": 108,
+      "total_calculado": 108,
       "top6_total": 67,
       "bonus_total": 1,
       "carry_points": 0,
       "carry_rounds": 0,
       "avulsos_points": 0,
-      "total_somado": 106,
+      "total_somado": 108,
       "rounds_sem_palpite": [],
       "rounds_played": 12,
       "avg_points": 5.7,
@@ -844,7 +844,7 @@
         17,
         22
       ],
-      "compensation_total": 38
+      "compensation_total": 40
     },
     {
       "position": 10,
@@ -893,14 +893,14 @@
       "position": 11,
       "player_id": "lage",
       "name": "Lage",
-      "total": 90,
-      "total_calculado": 90,
+      "total": 92,
+      "total_calculado": 92,
       "top6_total": 18,
       "bonus_total": 0,
       "carry_points": 0,
       "carry_rounds": 0,
       "avulsos_points": 0,
-      "total_somado": 90,
+      "total_somado": 92,
       "rounds_sem_palpite": [],
       "rounds_played": 3,
       "avg_points": 6.0,
@@ -930,7 +930,7 @@
         21,
         22
       ],
-      "compensation_total": 72
+      "compensation_total": 74
     }
   ]
 }

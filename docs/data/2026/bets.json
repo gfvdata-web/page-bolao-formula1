@@ -5128,7 +5128,7 @@
             "VER",
             "RUS",
             "NOR",
-            "HAR",
+            "HAD",
             "LEC"
           ],
           "top6_detail": [
@@ -5162,10 +5162,10 @@
             },
             {
               "pos": 5,
-              "guess": "HAR",
+              "guess": "HAD",
               "real": "HAD",
-              "points": 0,
-              "reason": "fora"
+              "points": 2,
+              "reason": "exata"
             },
             {
               "pos": 6,
@@ -5175,12 +5175,12 @@
               "reason": "fora"
             }
           ],
-          "top6_points": 4,
+          "top6_points": 6,
           "bonus_driver": "RUS",
           "bonus_guess": 3,
           "bonus_real_pos": 1,
           "bonus_points": 0,
-          "total": 4
+          "total": 6
         }
       }
     },
