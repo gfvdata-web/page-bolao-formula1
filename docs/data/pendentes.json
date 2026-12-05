@@ -1,10 +1,4 @@
 {
   "temporada": 2026,
-  "pendentes": [
-    {
-      "round": 23,
-      "race": "Abu Dhabi",
-      "qualifying_utc": "2026-12-05T14:00:00Z"
-    }
-  ]
+  "pendentes": []
 }

@@ -611,80 +611,80 @@
     },
     "pilotos": {
       "ALB": {
-        "Williams": 22
+        "Williams": 23
       },
       "ALO": {
-        "Aston Martin": 22
+        "Aston Martin": 23
       },
       "ANT": {
-        "Mercedes": 22
+        "Mercedes": 23
       },
       "BEA": {
-        "Haas": 21
+        "Haas": 22
       },
       "BOR": {
-        "Audi": 22
+        "Audi": 23
       },
       "BOT": {
-        "Cadillac": 22
+        "Cadillac": 23
       },
       "CAM": {
-        "Haas": 3
+        "Haas": 4
       },
       "COL": {
-        "Alpine": 22
+        "Alpine": 23
       },
       "GAS": {
-        "Alpine": 22
+        "Alpine": 23
       },
       "HAD": {
-        "Red Bull": 19
+        "Red Bull": 20
       },
       "HAM": {
-        "Ferrari": 22
+        "Ferrari": 23
       },
       "HIR": {
         "Haas": 1
       },
       "HUL": {
-        "Audi": 22
+        "Audi": 23
       },
       "LAW": {
-        "RB": 19,
+        "RB": 20,
         "Red Bull": 3
       },
       "LEC": {
-        "Ferrari": 22
+        "Ferrari": 23
       },
       "LIN": {
-        "RB": 22
+        "RB": 23
       },
       "NOR": {
-        "McLaren": 22
+        "McLaren": 23
       },
       "OCO": {
         "Haas": 18
       },
       "PER": {
-        "Cadillac": 22
+        "Cadillac": 23
       },
       "PIA": {
-        "McLaren": 22
+        "McLaren": 23
       },
       "RUS": {
-        "Mercedes": 22
+        "Mercedes": 23
       },
       "SAI": {
-        "Williams": 21
+        "Williams": 22
       },
       "STR": {
-        "Aston Martin": 20
+        "Aston Martin": 21
       },
       "TSU": {
         "RB": 3
       },
       "VER": {
-        "Red Bull": 21
+        "Red Bull": 22
       }
     }
   }
