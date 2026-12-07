@@ -105,7 +105,14 @@ function anoPedido() {
 
 // Edição da "Gazeta do Bolão" (boletim de fim de temporada) por ano: o botão
 // "Acessar a Gazeta" aparece ao lado do título só na página geral desse ano.
-const GAZETAS = { 2026: "./gazeta/2026.html" };
+const GAZETAS = {
+  2021: "./gazeta/2021.html",
+  2022: "./gazeta/2022.html",
+  2023: "./gazeta/2023.html",
+  2024: "./gazeta/2024.html",
+  2025: "./gazeta/2025.html",
+  2026: "./gazeta/2026.html",
+};
 
 function entradaTemporada(ano = TEMPORADA) {
   return (SEASONS?.temporadas || []).find((t) => String(t.ano) === String(ano));

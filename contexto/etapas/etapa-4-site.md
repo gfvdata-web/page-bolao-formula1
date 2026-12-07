@@ -808,3 +808,14 @@ médias). Estilos: `.aviso-pilotos-rodada`, `.selo-pilotos-rodada`, `.bonus-linh
   `#btn-gazeta` ("📰 Acessar a Gazeta") fica ao lado do título só na página
   geral dos anos listados em `GAZETAS` (`app.js`); fica escondido no modo
   página (`entrarModoPagina`). No celular (≤560 px) ele desce para uma 2ª linha.
+
+**Ajuste posterior (2026-12-07): Gazetas de 2021 a 2025.**
+- Uma Gazeta por temporada encerrada, no mesmo modelo retrô da de 2026 (folha A4
+  única, fontes Abril Fatface / Old Standard TT / Special Elite). Cada edição só
+  sabe o que tinha acontecido até o fim daquele ano: arquivo de campeões e quadro
+  de medalhas acumulados até ela. Números tirados de `docs/data/<ano>/`
+  (total e ordem oficiais; estatísticas por rodada a partir dos palpites).
+- Página das temporadas passadas: "← Voltar" leva a `../?ano=<ano>`; a do ano
+  atual continua em `../`. `GAZETAS` lista 2021–2026.
+- Teste: toda temporada do `hall_of_fame.json` tem Gazeta. Ao encerrar 2027,
+  fazer a Gazeta dela (o HTML-fonte das edições não fica no repositório; o PDF é a fonte).

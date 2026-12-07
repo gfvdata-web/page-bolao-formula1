@@ -233,10 +233,16 @@ class TestGazeta(unittest.TestCase):
                     self.assertTrue((pagina.parent / ref).is_file(), ref)
                 self.assertIn(f'href="./gazeta-{ano}.pdf" download', html)
                 self.assertIn(f'src="./gazeta-{ano}.svg"', html)
-                self.assertIn('href="../"', html)  # Voltar
+                # Voltar: página geral da temporada (a atual em "../", as passadas em "../?ano=")
+                self.assertRegex(html, rf'id="gazeta-voltar" href="\.\./(\?ano={ano})?"')
                 self.assertNotIn("style.css", html)  # sem o tema do site
                 self.assertTrue((pagina.parent / f"gazeta-{ano}.pdf").read_bytes().startswith(b"%PDF"))
                 self.assertTrue((pagina.parent / f"gazeta-{ano}.svg").read_text(encoding="utf-8").startswith("<svg"))
+
+    def test_toda_temporada_encerrada_tem_gazeta(self):
+        hall = json.loads((DOCS / "data" / "hall_of_fame.json").read_text(encoding="utf-8"))
+        for item in hall["anos"]:
+            self.assertIn(str(item["ano"]), self.GAZETAS, item["ano"])
 
 
 if __name__ == "__main__":
