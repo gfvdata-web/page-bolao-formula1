@@ -13,6 +13,7 @@
 #   - abas (Ranking/Rendimento/Pilotos/Hall) e sub-abas (Geral, Corridas,
 #     Palpites, Ponto extra, Simulador, Regras; Preferência, Rendimento) ... test_site_estatico.py
 #   - rotas ?ano ?jogador ?piloto ?menu ?jogadores ?pilotos + links ......... test_site_estatico.py
+#   - Gazeta: botão do topo (GAZETAS) + docs/gazeta/<ano>.html, .svg e .pdf  test_site_estatico.py
 #   - bandeiras (docs/flags) x circuitos dos calendários .................... test_site_estatico.py
 #   - style.css: chaves, tokens var(--x), tema escuro nos dois seletores .... test_site_estatico.py
 #   - JSON lidos pelo JS: standings, bets, results, calendar, seasons,

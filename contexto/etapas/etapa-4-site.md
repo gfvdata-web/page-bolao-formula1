@@ -789,3 +789,22 @@ por piloto), matriz de Palpites (linha "Piloto" com os dois chutes), Ponto extra
 aviso ⭐), % de acerto (`universoJogadores` e `analise.js` usam o teto da rodada)
 e "Piloto rodada" em `analise.js` (conta por piloto). Simulador não muda (usa
 médias). Estilos: `.aviso-pilotos-rodada`, `.selo-pilotos-rodada`, `.bonus-linhas`.
+
+**Ajuste posterior (2026-12-06): fim da temporada 2026 e Gazeta do Bolão.**
+- Encerrar uma temporada = pôr o pódio dela no `hall_of_fame.json` (2026: Dalla,
+  Ferrari, Vinícius). Não existe flag "encerrada": o Menu e a aba Hall mostram
+  "🏁 Em andamento" + barra de progresso para todo ano de `seasons.json` sem pódio
+  no Hall, então em 2027 a barra volta sozinha quando o ano entrar em
+  `seasons.json`. Medalhas de `?jogador`/`?jogadores` saem do mesmo arquivo.
+- Gráfico "Posição no ranking por temporada" (`?jogador`): o ponto do ano atual
+  só fica tracejado com "Parcial" enquanto `rodadas < rodadas_totais`.
+- O teste do Hall aceita o ano atual no Hall só com a temporada completa
+  (`meta.rodadas == rodadas_totais` e sem `parcial`).
+- Gazeta: o boletim de fim de temporada (PDF de página única) fica em
+  `docs/gazeta/gazeta-<ano>.pdf`. A página `docs/gazeta/<ano>.html` mostra
+  `gazeta-<ano>.svg`, o próprio PDF convertido com o texto em curvas (PyMuPDF,
+  `get_svg_image(text_as_path=True)`), para ser idêntica ao PDF. A página só tem
+  "← Voltar" e "Baixar PDF", sem abas e sem o tema do site. O botão
+  `#btn-gazeta` ("📰 Acessar a Gazeta") fica ao lado do título só na página
+  geral dos anos listados em `GAZETAS` (`app.js`); fica escondido no modo
+  página (`entrarModoPagina`). No celular (≤560 px) ele desce para uma 2ª linha.

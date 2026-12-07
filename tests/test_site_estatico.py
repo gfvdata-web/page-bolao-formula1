@@ -213,5 +213,31 @@ class TestCodigoJs(unittest.TestCase):
         self.assertEqual([p.name for p in DOCS.rglob("*.md")], [])
 
 
+class TestGazeta(unittest.TestCase):
+    """Botão "Acessar a Gazeta" + página da Gazeta (cópia do PDF, sem abas)."""
+
+    GAZETAS = dict(re.findall(r'(\d{4}):\s*"\./(gazeta/[^"]+)"', re.search(r"const GAZETAS = \{([^}]*)\}", APP).group(1)))
+
+    def test_botao_no_topo_comeca_escondido(self):
+        self.assertRegex(HTML, r'<a class="topo-gazeta" id="btn-gazeta" href="\./gazeta/\d{4}\.html" hidden>')
+        self.assertIn('getElementById("btn-gazeta")', APP)
+
+    def test_cada_edicao_tem_pagina_svg_e_pdf(self):
+        self.assertTrue(self.GAZETAS)
+        for ano, caminho in self.GAZETAS.items():
+            with self.subTest(ano=ano):
+                pagina = DOCS / caminho
+                self.assertEqual(pagina.name, f"{ano}.html")
+                html = pagina.read_text(encoding="utf-8")
+                for ref in re.findall(r'(?:src|href)="\./([^"]+)"', html):
+                    self.assertTrue((pagina.parent / ref).is_file(), ref)
+                self.assertIn(f'href="./gazeta-{ano}.pdf" download', html)
+                self.assertIn(f'src="./gazeta-{ano}.svg"', html)
+                self.assertIn('href="../"', html)  # Voltar
+                self.assertNotIn("style.css", html)  # sem o tema do site
+                self.assertTrue((pagina.parent / f"gazeta-{ano}.pdf").read_bytes().startswith(b"%PDF"))
+                self.assertTrue((pagina.parent / f"gazeta-{ano}.svg").read_text(encoding="utf-8").startswith("<svg"))
+
+
 if __name__ == "__main__":
     unittest.main()

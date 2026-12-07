@@ -138,6 +138,30 @@ header.topo h1 {
   text-decoration: none;
 }
 .topo-menu:hover { border-color: var(--acento); color: var(--acento); }
+/* Botão "Acessar a Gazeta" ao lado do título (só no ano que tem edição). */
+.topo-gazeta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  border: 1px solid var(--borda);
+  border-radius: 999px;
+  background: var(--bg-card);
+  color: var(--texto);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.32rem 0.7rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.topo-gazeta[hidden] { display: none; }
+.topo-gazeta:hover { border-color: var(--acento); color: var(--acento); }
+/* Celular: título e Menu/tema na 1ª linha; a Gazeta desce para a 2ª. */
+@media (max-width: 560px) {
+  .topo__linha { flex-wrap: wrap; row-gap: 0.45rem; }
+  #topo-titulo { white-space: nowrap; }
+  .topo__acoes { order: 2; }
+  .topo-gazeta { order: 3; }
+}
 .topo-menu--ativo { background: var(--acento); border-color: var(--acento); color: #fff; }
 .topo-menu--ativo:hover { color: #fff; }
 

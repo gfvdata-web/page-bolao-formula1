@@ -324,7 +324,17 @@ class TestResultsECalendario(unittest.TestCase):
 class TestHallRegrasEquipes(unittest.TestCase):
     def test_hall_of_fame(self):
         hof = _json(PUB / "hall_of_fame.json")
-        self.assertEqual(sorted(a["ano"] for a in hof["anos"]), sorted(a for a in ANOS if a != SEASONS["atual"]))
+        # Temporada atual entra no Hall só depois de encerrada (todas as rodadas
+        # consolidadas); enquanto está em andamento, fica de fora.
+        atual = SEASONS["atual"]
+        meta = _json(PUB / str(atual) / "standings.json")["meta"]
+        encerrada = meta["rodadas"] == meta["rodadas_totais"] and not meta["parcial"]
+        esperados = [a for a in ANOS if a != atual or encerrada]
+        anos_hof = [a["ano"] for a in hof["anos"]]
+        self.assertTrue(set(anos_hof) <= set(ANOS), "ano no Hall sem temporada publicada")
+        self.assertEqual(sorted(a for a in anos_hof if a != atual), sorted(a for a in esperados if a != atual))
+        if atual in anos_hof:
+            self.assertTrue(encerrada, f"{atual} no Hall com a temporada ainda em andamento")
         for a in hof["anos"]:
             with self.subTest(ano=a["ano"]):
                 podio = [a["ouro"], a["prata"], a["bronze"]]

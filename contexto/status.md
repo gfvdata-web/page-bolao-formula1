@@ -49,4 +49,7 @@ para não invadir as etapas vizinhas.
 - **Vigia (item d):** código recuperado para `vigia/` em 2026-11-07 e
   `pendentes.json` passou a ser gerado. Falta conferir nos logs do Worker se o
   disparo funcionou numa rodada real e então desligar a vigília do `pipeline.yml`.
+- **Temporada 2026 encerrada** (2026-12-06): pódio no Hall of Fame (Dalla,
+  Ferrari, Vinícius) e Gazeta publicada em `docs/gazeta/2026.html`. Para 2027:
+  subir `TEMPORADA_ATUAL` e gerar os dados da nova temporada (etapa-4 mesma data).
 - Pendências gerais e decisões adiadas: seção 9 de `visao-geral.md`.

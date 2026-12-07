@@ -1,5 +1,6 @@
 {
   "anos": [
+    { "ano": 2026, "ouro": "dalla", "prata": "ferrari", "bronze": "vinicius" },
     { "ano": 2025, "ouro": "vinicius", "prata": "guilherme", "bronze": "igor" },
     { "ano": 2024, "ouro": "arthur", "prata": "dalla", "bronze": "lage" },
     { "ano": 2023, "ouro": "dalla", "prata": "lage", "bronze": "igor" },

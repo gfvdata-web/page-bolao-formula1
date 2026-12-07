@@ -103,6 +103,10 @@ function anoPedido() {
   return p && /^\d{4}$/.test(p) ? p : null;
 }
 
+// Edição da "Gazeta do Bolão" (boletim de fim de temporada) por ano: o botão
+// "Acessar a Gazeta" aparece ao lado do título só na página geral desse ano.
+const GAZETAS = { 2026: "./gazeta/2026.html" };
+
 function entradaTemporada(ano = TEMPORADA) {
   return (SEASONS?.temporadas || []).find((t) => String(t.ano) === String(ano));
 }
@@ -3116,6 +3120,8 @@ function entrarModoPagina(secaoId, icone, titulo, voltarHref, voltarRotulo) {
   document.title = titulo;
   const badge = document.getElementById("hist-badge");
   if (badge) badge.hidden = true;
+  const gazeta = document.getElementById("btn-gazeta");
+  if (gazeta) gazeta.hidden = true; // Gazeta só na página geral da temporada
   mostrarVoltar(voltarHref, voltarRotulo);
 }
 
@@ -3266,7 +3272,11 @@ function renderGraficoPosicaoJogador(canvas, temporadas) {
   const MEDALHA = { 1: "🥇", 2: "🥈", 3: "🥉" };
   const anoAtual = String(SEASONS?.atual ?? "");
   const ultimoIdx = temporadas.length - 1;
-  const parcialFinal = temporadas.length > 1 && labels[ultimoIdx] === anoAtual;
+  // Ponto do ano atual fica tracejado ("Parcial") só enquanto a temporada não
+  // terminou (rodadas consolidadas < rodadas do calendário).
+  const entAtual = entradaTemporada(anoAtual);
+  const atualEmAndamento = !!entAtual && entAtual.rodadas < entAtual.rodadas_totais;
+  const parcialFinal = temporadas.length > 1 && labels[ultimoIdx] === anoAtual && atualEmAndamento;
 
   // Emoji da medalha nos pódios; número da posição (rótulo limpo) no resto.
   const pluginRotulos = {
@@ -4755,6 +4765,11 @@ function aplicarModoHistorico() {
   if (titulo && titulo.firstChild) titulo.firstChild.textContent = `🏁 Bolão F1 ${TEMPORADA} `;
   document.title = `Bolão F1 ${TEMPORADA}`;
   if (badge) badge.hidden = !MODO_HISTORICO;
+  const gazeta = document.getElementById("btn-gazeta");
+  if (gazeta) {
+    gazeta.hidden = !GAZETAS[TEMPORADA];
+    if (GAZETAS[TEMPORADA]) gazeta.href = GAZETAS[TEMPORADA];
+  }
 
   if (MODO_HISTORICO) mostrarVoltar("?menu", "Menu");
 
