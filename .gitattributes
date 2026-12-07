@@ -10,3 +10,5 @@ gradlew text eol=lf
 *.jar binary
 .githooks/* text eol=lf
 scripts/* text eol=lf
+# Mensagens geradas pelo bolao.historico (LF, comparadas byte a byte no teste).
+data/*/messages/*.txt text eol=lf
